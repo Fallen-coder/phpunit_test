@@ -7,16 +7,16 @@ class Person{
     public function getFirstName():string{
         return $this->first_name;
     }
-    public function setFirstName(string $first_name):string{
+    public function setFirstName(string $first_name):void{
         $this->first_name=$first_name;
     }
     public function getSurname():string{
         return $this->surname;
     }
-    public function setSurname(string $surname):string{
+    public function setSurname(string $surname):void{
         $this->surname=$surname;
     }
     public function getFullName():string{
-        return $this->first_name." //// ".$this->surname;
+        return $this->first_name." ".$this->surname;
     }
 }
